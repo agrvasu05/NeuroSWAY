@@ -1,0 +1,15 @@
+saved_models/
+ml_fall_detections/
+ml_logs/
+trainingresults/
+data/physionet/
+data/urfd/
+data/gaitrec/
+data/ltmm/
+*.pkl
+*.pt
+*.mp4
+*.jpg
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
